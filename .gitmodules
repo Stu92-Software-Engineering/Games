@@ -1,0 +1,3 @@
+[submodule "TERA/HPpotter-master"]
+	path = TERA/HPpotter-master
+	url = https://github.com/Stu92/HPpotter-master.git
