@@ -7,3 +7,6 @@
 [submodule "TERA/Exit_Instantly_Updated"]
 	path = TERA/Exit_Instantly_Updated
 	url = https://github.com/Stu92/Exit_Instantly_Updated.git
+[submodule "TERA/skill-prediction"]
+	path = TERA/skill-prediction
+	url = https://github.com/Stu92/skill-prediction.git
