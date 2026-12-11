@@ -10,3 +10,6 @@
 [submodule "TERA/skill-prediction"]
 	path = TERA/skill-prediction
 	url = https://github.com/Stu92/skill-prediction.git
+[submodule "TERA/unlimited-flying-tera"]
+	path = TERA/unlimited-flying-tera
+	url = https://github.com/Stu92/unlimited-flying-tera.git
