@@ -1,3 +1,6 @@
 [submodule "TERA/HPpotter-master"]
 	path = TERA/HPpotter-master
 	url = https://github.com/Stu92/HPpotter-master.git
+[submodule "TERA/S1ENGINE__Low-performance_PC"]
+	path = TERA/S1ENGINE__Low-performance_PC
+	url = https://github.com/Stu92/S1ENGINE__Low-performance_PC.git
